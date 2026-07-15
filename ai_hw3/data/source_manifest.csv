@@ -1,0 +1,37 @@
+source_file,title,format,source_type,origin_url,notes
+01_introduction_to_prompt_engineering.md,01 Introduction To Prompt Engineering,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+02_zero_shot_prompting.md,02 Zero Shot Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+03_few_shot_prompting.md,03 Few Shot Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+04_chain_of_thought_prompting.md,04 Chain Of Thought Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+05_self_consistency.md,05 Self Consistency,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+06_tree_of_thoughts.md,06 Tree Of Thoughts,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+07_react_prompting.md,07 React Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+08_retrieval_augmented_generation.md,08 Retrieval Augmented Generation,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+09_role_prompting.md,09 Role Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+10_prompt_chaining.md,10 Prompt Chaining,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+11_output_formatting.md,11 Output Formatting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+12_prompt_injection_safety.md,12 Prompt Injection Safety,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+13_in_context_learning.md,13 In Context Learning,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+14_instruction_tuning.md,14 Instruction Tuning,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+15_evaluation_llm_outputs.md,15 Evaluation Llm Outputs,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+16_multimodal_prompting.md,16 Multimodal Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+17_agent_prompting.md,17 Agent Prompting,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+18_system_prompts_design.md,18 System Prompts Design,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+19_temperature_sampling.md,19 Temperature Sampling,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+20_context_window_management.md,20 Context Window Management,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+21_structured_output_json_mode.md,21 Structured Output Json Mode,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+22_automatic_prompt_optimization.md,22 Automatic Prompt Optimization,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+23_llm_api_best_practices.md,23 Llm Api Best Practices,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+24_prompt_engineering_for_code.md,24 Prompt Engineering For Code,md,Curated topic note,,Curated markdown note synthesized from public prompt-engineering references.
+25_human_level_prompt_engineers.txt,Large Language Models Are Human-Level Prompt Engineers,txt,Primary source arXiv abstract,https://arxiv.org/abs/2211.01910,Automatic Prompt Engineer (APE) and prompt optimization.
+26_dspy_self_improving_pipelines.txt,DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines,txt,Primary source arXiv abstract,https://arxiv.org/abs/2310.03714,Declarative LM pipelines and optimization loops.
+27_zero_shot_reasoners.txt,Large Language Models are Zero-Shot Reasoners,txt,Primary source arXiv abstract,https://arxiv.org/abs/2205.11916,Zero-shot CoT and reasoning prompt design.
+28_chain_of_thought_prompting_elicits_reasoning.pdf,Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,pdf,Primary source arXiv PDF,https://arxiv.org/pdf/2201.11903.pdf,Foundational PDF for step-by-step reasoning prompts.
+29_react_synergizing_reasoning_acting.txt,ReAct: Synergizing Reasoning and Acting in Language Models,txt,Primary source arXiv abstract,https://arxiv.org/abs/2210.03629,Interleaved reasoning and acting for tool-augmented LLMs.
+30_self_consistency_cot.txt,Self-Consistency Improves Chain of Thought Reasoning in Language Models,txt,Primary source arXiv abstract,https://arxiv.org/abs/2203.11171,Sampling multiple reasoning paths and majority voting.
+31_tree_of_thoughts.txt,Tree of Thoughts: Deliberate Problem Solving with Large Language Models,txt,Primary source arXiv abstract,https://arxiv.org/abs/2305.10601,Tree-structured reasoning with exploration and backtracking.
+32_rag_knowledge_intensive_nlp.txt,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,txt,Primary source arXiv abstract,https://arxiv.org/abs/2005.11401,Foundation of RAG combining retrieval with generation.
+33_toolformer.txt,Toolformer: Language Models Can Teach Themselves to Use Tools,txt,Primary source arXiv abstract,https://arxiv.org/abs/2302.04761,Self-supervised tool use learning for LLMs.
+34_constitutional_ai.txt,Constitutional AI: Harmlessness from AI Feedback,txt,Primary source arXiv abstract,https://arxiv.org/abs/2212.08073,RLAIF and constitutional principles for AI safety.
+35_attention_is_all_you_need.txt,Attention Is All You Need,txt,Primary source arXiv abstract,https://arxiv.org/abs/1706.03762,The Transformer architecture underpinning all modern LLMs.
+36_least_to_most_prompting.txt,Least-to-Most Prompting Enables Complex Reasoning in Large Language Models,txt,Primary source arXiv abstract,https://arxiv.org/abs/2205.10625,Problem decomposition for easy-to-hard generalization.

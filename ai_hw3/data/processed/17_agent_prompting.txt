@@ -1,0 +1,156 @@
+Agent-Based Prompting and Agentic Systems
+Definition
+
+Agent-based prompting involves designing prompts that enable LLMs to operate as autonomous agents — systems that can perceive their environment, make decisions, take actions, and iterate towards goals. This represents the frontier of prompt engineering, where LLMs move beyond single-turn question-answering to multi-step, tool-using problem solvers.
+The Agent Architecture
+Core Components
+- **Planning**: Breaking goals into sub-tasks
+- **Memory**: Short-term (conversation) and long-term (persistent storage)
+- **Tool Use**: Interacting with external systems
+- **Reflection**: Self-evaluation and error correction
+Agent Loop
+
+while goal not achieved:
+- Observe current state
+- Think about next action (reasoning)
+- Select and execute action (tool use)
+- Observe result
+- Update memory
+- Decide if goal is met or adjust plan
+Prompting for Agent Behavior
+System Prompt Design for Agents
+
+You are an AI research assistant with access to the following tools:
+- search(query): Search the web for information
+- read_file(path): Read contents of a file
+- write_file(path, content): Write content to a file
+- run_code(code): Execute Python code
+- ask_user(question): Ask the user a clarifying question
+
+Your task is to help the user accomplish their goal by:
+- Breaking the goal into manageable steps
+- Using the appropriate tools for each step
+- Verifying your results before providing the final answer
+- Asking for clarification when the request is ambiguous
+
+Always explain your reasoning before taking an action.
+Planning Prompts
+
+Given the following goal: {goal}
+Break this into a step-by-step plan:
+- What information do I need?
+- What tools should I use?
+- What is the logical order of operations?
+- How will I verify success?
+Reflection Prompts
+
+Review your previous actions and their results:
+{action_history}
+
+Evaluate:
+- Are you making progress towards the goal?
+- Were any actions unsuccessful? Why?
+- Should you adjust your approach?
+- What should the next action be?
+Major Agent Frameworks
+LangChain Agents
+- ReAct-style agents with tool selection
+- Support for custom tools and chains
+- Memory management (conversation, entity, summary)
+AutoGPT
+- Fully autonomous agent with internet access
+- Long-term memory via vector databases
+- File I/O and code execution capabilities
+CrewAI
+- Multi-agent collaboration framework
+- Role-based agent design
+- Task delegation and coordination
+Microsoft AutoGen
+- Multi-agent conversation framework
+- Human-in-the-loop support
+- Code execution sandbox
+OpenAI Assistants API
+- Built-in tool use (code interpreter, retrieval, functions)
+- Thread management for conversations
+- File handling and knowledge retrieval
+Multi-Agent Systems
+Architecture Patterns
+Hierarchical
+
+Manager Agent
+├── Research Agent
+├── Writing Agent
+└── Review Agent
+Collaborative
+
+Agent A ←→ Agent B ←→ Agent C
+(all agents communicate freely)
+Pipeline
+
+Agent A → Agent B → Agent C → Output
+(sequential processing)
+Multi-Agent Prompting Example
+
+You are part of a team of 3 agents:
+- Researcher: Gathers and verifies information
+- Writer: Creates well-structured content
+- Editor: Reviews and improves quality
+
+You are the [role]. Collaborate with your team members by:
+- Completing your assigned portion of the task
+- Providing clear handoff notes for the next agent
+- Flagging any issues or uncertainties
+Tool Use Design
+Function Calling Format
+
+json
+{
+"name": "search_database",
+"description": "Search the product database by name or category",
+"parameters": {
+"query": {"type": "string", "description": "Search term"},
+"category": {"type": "string", "enum": ["electronics", "clothing", "food"]},
+"max_results": {"type": "integer", "default": 5}
+}
+}
+Best Practices for Tool Descriptions
+- Clear, specific function names
+- Detailed parameter descriptions
+- Example inputs and expected outputs
+- Error handling guidance
+- When to use (and when NOT to use) each tool
+Agent Memory Systems
+Short-Term Memory
+- Current conversation context
+- Recent action history
+- Working scratchpad
+Long-Term Memory
+- Vector database for semantic retrieval
+- Structured database for facts
+- File system for artifacts
+Episodic Memory
+- Records of past successful strategies
+- Failure cases and lessons learned
+- User preferences and patterns
+Challenges in Agent Systems
+- **Hallucinated Actions**: Agent may attempt non-existent tools
+- **Infinite Loops**: Getting stuck in repetitive action cycles
+- **Error Cascading**: Early mistakes compound through the pipeline
+- **Cost Control**: Autonomous agents can make many expensive API calls
+- **Safety**: Agents with tool access need careful sandboxing
+- **Evaluation**: Difficult to evaluate open-ended agent behavior
+Best Practices
+- Start with simple agents and add complexity incrementally
+- Implement clear stopping conditions and maximum iteration limits
+- Log all agent actions for debugging and monitoring
+- Use human-in-the-loop for high-stakes decisions
+- Sandbox tool execution (especially code execution)
+- Design clear, descriptive tool specifications
+- Include error handling and recovery in agent prompts
+- Test with diverse scenarios including edge cases
+References
+- Yao, S. et al. (2023). "ReAct: Synergizing Reasoning and Acting in Language Models." ICLR.
+- Significant Gravitas. (2023). "AutoGPT: An Autonomous GPT-4 Experiment."
+- Wu, Q. et al. (2023). "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation." arXiv.
+- Park, J. et al. (2023). "Generative Agents: Interactive Simulacra of Human Behavior." UIST.
+- Wang, L. et al. (2024). "A Survey on Large Language Model based Autonomous Agents." arXiv.

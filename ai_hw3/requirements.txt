@@ -1,0 +1,7 @@
+# Python >= 3.10 (developed with 3.12.4)
+sentence-transformers>=2.7.0
+psycopg2-binary>=2.9.0
+pgvector>=0.3.0
+pypdf>=4.2.0
+python-dotenv>=1.0.0
+litellm>=1.40.0

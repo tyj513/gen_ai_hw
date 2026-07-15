@@ -1,0 +1,23 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Docker persistent data (pgvector)
+docker/
+
+# File hashes (auto-generated)
+.file_hashes.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API key
+api_key.txt

@@ -1,0 +1,14 @@
+Title: Constitutional AI: Harmlessness from AI Feedback
+Authors: Bai, Yuntao, Kadavath, Saurav, Kundu, Sandipan, Askell, Amanda, Kernion, Jackson, Jones, Andy, Chen, Anna, Goldie, Anna, Mirhoseini, Azalia, McKinnon, Cameron, Chen, Carol, Olsson, Catherine, Olah, Christopher, Hernandez, Danny, Drain, Dawn, Ganguli, Deep, Li, Dustin, Tran-Johnson, Eli, Perez, Ethan, Kerr, Jamie, Mueller, Jared, Ladish, Jeffrey, Landau, Joshua, Ndousse, Kamal, Lukosuite, Kamile, Lovitt, Liane, Sellitto, Michael, Elhage, Nelson, Schiefer, Nicholas, Mercado, Noemi, DasSarma, Nova, Lasenby, Robert, Larson, Robin, Ringer, Sam, Johnston, Scott, Kravec, Shauna, El Showk, Sheer, Fort, Stanislav, Lanham, Tamera, Telleen-Lawton, Timothy, Conerly, Tom, Henighan, Tom, Hume, Tristan, Bowman, Samuel R., Hatfield-Dodds, Zac, Mann, Ben, Amodei, Dario, Joseph, Nicholas, McCandlish, Sam, Brown, Tom, Kaplan, Jared
+Source Type: arXiv abstract
+Source URL: https://arxiv.org/abs/2212.08073
+Focus: Training AI systems to be harmless using AI-generated feedback and constitutional principles.
+
+Abstract:
+As AI systems become more capable, we would like to enlist their help to supervise other AIs. We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs. The only human oversight is provided through a set of principles, or a constitution, which governs AI behavior. The method comprises both a supervised learning (SL) and a reinforcement learning from AI feedback (RLAIF) phase. In the SL phase, we sample from an initial model, then generate a self-critique and revision, and then fine-tune the original model on revised responses. In the RLAIF phase, we sample from the fine-tuned model, use a language model to evaluate which of two samples is better, and then train a preference model from this dataset of AI preferences. We then train with RLAIF using the preference model as the reward signal. Essentially, we are asking an AI to examine and improve its outputs according to a set of constitutional principles. Our method is able to train a harmless but non-evasive AI assistant that engages with harmful queries by explaining its objections to them. Both the SL and RLAIF stages significantly improve the harmlessness of AI assistants, while not hurting helpfulness significantly. We find that the chain-of-thought reasoning in critiques and revisions is essential for achieving a high-quality distillation.
+
+Key Contributions:
+- Introduces Constitutional AI (CAI) as a method for training harmless AI without human harm labels.
+- Proposes RLAIF (Reinforcement Learning from AI Feedback) as an alternative to RLHF.
+- Demonstrates that AI self-critique and revision can reduce harmful outputs while maintaining helpfulness.
+- Shows that explicit principles (a constitution) can guide AI behavior, relevant to prompt engineering safety.
